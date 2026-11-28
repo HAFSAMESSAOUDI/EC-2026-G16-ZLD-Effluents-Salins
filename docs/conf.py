@@ -1,0 +1,12 @@
+project = 'G16 — Conception d’un procédé Zero Liquid Discharge (ZLD) : évaporation-cristallisation des effluents salins et récupération de l’eau et des sels.'
+author = 'Zeroual Khadija ; Benrhazal Salma ; Elangoud Douha'
+copyright = '2026, ' + author
+language = 'fr'
+extensions = ['sphinx.ext.mathjax', 'sphinx.ext.githubpages']
+html_theme = 'alabaster'
+html_title = project
+html_static_path = ['_static']
+html_css_files = ['custom.css']
+html_theme_options = {'fixed_sidebar': True, 'page_width': '1160px', 'sidebar_width': '260px'}
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+nitpicky = True
