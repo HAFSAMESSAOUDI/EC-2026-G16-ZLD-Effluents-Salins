@@ -1,7 +1,8 @@
-# Modèles scientifiques Python
+# Python : modèle ZLD (MED + cristalliseur)
 
-Déposer les sources, les données d'entrée et un fichier `requirements.txt` avec les versions des dépendances. Indiquer la version Python retenue et la commande de lancement réelle.
+Paquet `zld` : propriétés, MED, cristalliseur, indicateurs, économie, balayages, comparaison DWSIM.
+Calcul seul, depuis la racine du dépôt :
 
-Séparer les bilans, les propriétés thermodynamiques, les équilibres solide-liquide, le solveur et les scénarios. Ajouter les contrôles utiles : fermeture des bilans, cohérence des unités, valeurs limites et comparaison à des données de référence.
+    python -c "import sys; sys.path.insert(0,'Python'); from zld.params import Params; from zld.system import run; r=run(Params()); print(r['m_F'], r['STEC'], r['eco']['specific'])"
 
-Aucun modèle scientifique n'est implémenté dans cette structure initiale.
+Extraction des flux DWSIM : `python Python/scripts/extract_dwsim.py DWSIM/<fichier>.dwxmz`
