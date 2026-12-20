@@ -1,0 +1,6 @@
+﻿numpy
+scipy
+pandas
+plotly
+kaleido
+streamlit>=1.50

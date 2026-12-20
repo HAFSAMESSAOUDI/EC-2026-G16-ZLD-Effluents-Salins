@@ -1,0 +1,526 @@
+{
+  "units": [
+    {
+      "tag": "VALVE-1",
+      "type": "Valve",
+      "x": -15.739729833333334,
+      "y": -0.4321505
+    },
+    {
+      "tag": "HX-1",
+      "type": "HeatExchanger",
+      "x": -13.922566666666667,
+      "y": -1.0040303583333334
+    },
+    {
+      "tag": "Flash_1",
+      "type": "Vessel",
+      "x": -11.809000666666666,
+      "y": -1.1667724583333334
+    },
+    {
+      "tag": "VALVE-2",
+      "type": "Valve",
+      "x": -9.614416666666667,
+      "y": -1.8277305583333332
+    },
+    {
+      "tag": "HX-2",
+      "type": "HeatExchanger",
+      "x": -7.641604166666666,
+      "y": -1.8471163416666667
+    },
+    {
+      "tag": "V-2",
+      "type": "Vessel",
+      "x": -5.195201108333333,
+      "y": -1.5117118833333334
+    },
+    {
+      "tag": "VALVE-3",
+      "type": "Valve",
+      "x": -3.4496724999999997,
+      "y": -1.9902208333333333
+    },
+    {
+      "tag": "HX-3",
+      "type": "HeatExchanger",
+      "x": -1.4954347000000001,
+      "y": -1.941442875
+    },
+    {
+      "tag": "Flash-3",
+      "type": "Vessel",
+      "x": 0.7144831975,
+      "y": -1.6021404250000002
+    },
+    {
+      "tag": "VALVE-4",
+      "type": "Valve",
+      "x": 2.410488125,
+      "y": -2.0719616666666667
+    },
+    {
+      "tag": "HX-4",
+      "type": "HeatExchanger",
+      "x": 3.8976402250000004,
+      "y": -2.126356
+    },
+    {
+      "tag": "flash-4",
+      "type": "Vessel",
+      "x": 5.318284166666667,
+      "y": -1.8439117416666666
+    },
+    {
+      "tag": "VALVE-5",
+      "type": "Valve",
+      "x": 7.0169983333333334,
+      "y": -2.40582275
+    },
+    {
+      "tag": "HX-5",
+      "type": "HeatExchanger",
+      "x": 8.778290833333333,
+      "y": -2.4174583333333337
+    },
+    {
+      "tag": "Flash -5",
+      "type": "Vessel",
+      "x": 10.592006416666667,
+      "y": -2.0219279
+    },
+    {
+      "tag": "COND-MED",
+      "type": "HeatExchanger",
+      "x": 12.549762,
+      "y": -1.5503013583333332
+    },
+    {
+      "tag": "MIX-1",
+      "type": "Mixer",
+      "x": 14.867946333333332,
+      "y": -2.7434613583333336
+    },
+    {
+      "tag": "CL-1",
+      "type": "Cooler",
+      "x": 16.26254275,
+      "y": -2.507889808333333
+    },
+    {
+      "tag": "HEAT-C",
+      "type": "Heater",
+      "x": 12.287447083333332,
+      "y": -4.014603675
+    },
+    {
+      "tag": "CRY-1",
+      "type": "UnitOp_Crystallizer",
+      "x": 17.259075,
+      "y": -4.6560925
+    },
+    {
+      "tag": "RCONV-1",
+      "type": "Reactor_Conversion",
+      "x": 14.452337666666667,
+      "y": -4.030467225
+    },
+    {
+      "tag": "COND-CRYST",
+      "type": "HeatExchanger",
+      "x": 21.118886333333332,
+      "y": -4.728369166666667
+    },
+    {
+      "tag": "MIX-eau final",
+      "type": "Mixer",
+      "x": 23.596881083333336,
+      "y": -4.96384125
+    },
+    {
+      "tag": "CL-2",
+      "type": "Cooler",
+      "x": 24.814391666666666,
+      "y": -5.315881666666667
+    }
+  ],
+  "streams": [
+    {
+      "tag": "S1_BRINE",
+      "src": null,
+      "dst": "VALVE-1",
+      "energy": false,
+      "x": -16.768644166666668,
+      "y": -0.49287653000000003
+    },
+    {
+      "tag": "S2_Vapeur chauffante",
+      "src": null,
+      "dst": "HX-1",
+      "energy": false,
+      "x": -16.68468425,
+      "y": -2.030260466666667
+    },
+    {
+      "tag": "S3_COOL_MED",
+      "src": null,
+      "dst": "COND-MED",
+      "energy": false,
+      "x": -16.76031083333333,
+      "y": 0.34083293249999996
+    },
+    {
+      "tag": "S4_COOL_CRYST",
+      "src": null,
+      "dst": "COND-CRYST",
+      "energy": false,
+      "x": -16.78160833333333,
+      "y": -2.748401133333333
+    },
+    {
+      "tag": "S1_BRINE_V1",
+      "src": "VALVE-1",
+      "dst": "HX-1",
+      "energy": false,
+      "x": -15.073032666666668,
+      "y": -0.4321505
+    },
+    {
+      "tag": "BRINE_HEATED_1",
+      "src": "HX-1",
+      "dst": "Flash_1",
+      "energy": false,
+      "x": -12.877620416666668,
+      "y": -0.6240715833333332
+    },
+    {
+      "tag": "S2_condenste",
+      "src": "HX-1",
+      "dst": null,
+      "energy": false,
+      "x": -13.220540333333334,
+      "y": -1.8539265916666667
+    },
+    {
+      "tag": "VAPOR_EFF1",
+      "src": "Flash_1",
+      "dst": "HX-2",
+      "energy": false,
+      "x": -10.945241666666668,
+      "y": -0.5552076025
+    },
+    {
+      "tag": "BRINE_EFF1",
+      "src": "Flash_1",
+      "dst": "VALVE-2",
+      "energy": false,
+      "x": -10.864125583333333,
+      "y": -1.9449919416666668
+    },
+    {
+      "tag": "BRINE_V2",
+      "src": "VALVE-2",
+      "dst": "HX-2",
+      "energy": false,
+      "x": -8.947792583333333,
+      "y": -1.8277305583333332
+    },
+    {
+      "tag": "BRINE_HEATED_2",
+      "src": "HX-2",
+      "dst": "V-2",
+      "energy": false,
+      "x": -6.6088016666666665,
+      "y": -1.4631184916666666
+    },
+    {
+      "tag": "CONDENSATE_EFF1",
+      "src": "HX-2",
+      "dst": "MIX-1",
+      "energy": false,
+      "x": -6.6268275,
+      "y": -3.0490353916666666
+    },
+    {
+      "tag": "VAPOR_EFF2",
+      "src": "V-2",
+      "dst": "HX-3",
+      "energy": false,
+      "x": -4.403546666666667,
+      "y": -1.05337715
+    },
+    {
+      "tag": "BRINE_EFF2",
+      "src": "V-2",
+      "dst": "VALVE-3",
+      "energy": false,
+      "x": -4.403546666666667,
+      "y": -2.13670705
+    },
+    {
+      "tag": "BRINE_V3",
+      "src": "VALVE-3",
+      "dst": "HX-3",
+      "energy": false,
+      "x": -2.78302,
+      "y": -1.9902208333333333
+    },
+    {
+      "tag": "BRINE_HEATED_3",
+      "src": "HX-3",
+      "dst": "Flash-3",
+      "energy": false,
+      "x": -0.5526925833333334,
+      "y": -1.566446175
+    },
+    {
+      "tag": "CONDENSATE_EFF2",
+      "src": "HX-3",
+      "dst": "MIX-1",
+      "energy": false,
+      "x": -0.7149362499999999,
+      "y": -2.7107872
+    },
+    {
+      "tag": "VAPOR_EFF3",
+      "src": "Flash-3",
+      "dst": "HX-4",
+      "energy": false,
+      "x": 1.506126025,
+      "y": -1.1438068416666667
+    },
+    {
+      "tag": "BRINE_EFF3",
+      "src": "Flash-3",
+      "dst": "VALVE-4",
+      "energy": false,
+      "x": 1.506126025,
+      "y": -2.2271347083333333
+    },
+    {
+      "tag": "BRINE_V4",
+      "src": "VALVE-4",
+      "dst": "HX-4",
+      "energy": false,
+      "x": 3.077147675,
+      "y": -2.0719616666666667
+    },
+    {
+      "tag": "BRINE_HEATED_4",
+      "src": "HX-4",
+      "dst": "flash-4",
+      "energy": false,
+      "x": 4.605999166666667,
+      "y": -1.7513498916666668
+    },
+    {
+      "tag": "\tCONDENSATE_EFF3",
+      "src": "HX-4",
+      "dst": "MIX-1",
+      "energy": false,
+      "x": 4.590463766666667,
+      "y": -2.7908734666666666
+    },
+    {
+      "tag": "VAPOR_EFF4",
+      "src": "flash-4",
+      "dst": "HX-5",
+      "energy": false,
+      "x": 6.109930416666667,
+      "y": -1.3855807
+    },
+    {
+      "tag": "\tBRINE_EFF4",
+      "src": "flash-4",
+      "dst": "VALVE-5",
+      "energy": false,
+      "x": 6.109930416666667,
+      "y": -2.4689244583333334
+    },
+    {
+      "tag": "BRINE_V5",
+      "src": "VALVE-5",
+      "dst": "HX-5",
+      "energy": false,
+      "x": 7.683659166666667,
+      "y": -2.40582275
+    },
+    {
+      "tag": "BRINE_HEATED_5",
+      "src": "HX-5",
+      "dst": "Flash -5",
+      "energy": false,
+      "x": 9.8938395,
+      "y": -1.9180308333333334
+    },
+    {
+      "tag": "CONDENSATE_EFF4",
+      "src": "HX-5",
+      "dst": "MIX-1",
+      "energy": false,
+      "x": 9.588423666666667,
+      "y": -3.2068229666666666
+    },
+    {
+      "tag": "VAPOR_EFF5",
+      "src": "Flash -5",
+      "dst": "COND-MED",
+      "energy": false,
+      "x": 11.383648666666666,
+      "y": -1.5635897333333333
+    },
+    {
+      "tag": "BRINE_EFF5",
+      "src": "Flash -5",
+      "dst": "HEAT-C",
+      "energy": false,
+      "x": 11.534027083333333,
+      "y": -4.0555775
+    },
+    {
+      "tag": "S3_MED_OUT",
+      "src": "COND-MED",
+      "dst": null,
+      "energy": false,
+      "x": 13.2581075,
+      "y": -1.1753003416666667
+    },
+    {
+      "tag": "CONDENSATE_MED",
+      "src": "COND-MED",
+      "dst": "MIX-1",
+      "energy": false,
+      "x": 13.249790416666666,
+      "y": -2.1996851583333332
+    },
+    {
+      "tag": "Eau douce ",
+      "src": "MIX-1",
+      "dst": "CL-1",
+      "energy": false,
+      "x": 15.468282083333333,
+      "y": -2.489148333333333
+    },
+    {
+      "tag": "E1",
+      "src": "CL-1",
+      "dst": null,
+      "energy": true,
+      "x": 16.950059,
+      "y": -3.195380833333333
+    },
+    {
+      "tag": "EAU_DOUCE_LIQ",
+      "src": "CL-1",
+      "dst": "MIX-eau final",
+      "energy": false,
+      "x": 16.950059,
+      "y": -2.487056475
+    },
+    {
+      "tag": "E2",
+      "src": null,
+      "dst": "HEAT-C",
+      "energy": true,
+      "x": 11.766603583333334,
+      "y": -4.702115833333334
+    },
+    {
+      "tag": "BRINE_HEATED_C",
+      "src": "HEAT-C",
+      "dst": "RCONV-1",
+      "energy": false,
+      "x": 12.974928833333333,
+      "y": -3.9937703416666666
+    },
+    {
+      "tag": "NACl_CRYSTALS",
+      "src": "CRY-1",
+      "dst": null,
+      "energy": false,
+      "x": 18.13235475,
+      "y": -4.198949683333334
+    },
+    {
+      "tag": "MOTHER_LIQUOR",
+      "src": "CRY-1",
+      "dst": null,
+      "energy": false,
+      "x": 18.144911666666665,
+      "y": -5.336249166666667
+    },
+    {
+      "tag": "E3",
+      "src": "RCONV-1",
+      "dst": null,
+      "energy": true,
+      "x": 14.493328833333333,
+      "y": -5.340458683333334
+    },
+    {
+      "tag": "38",
+      "src": "RCONV-1",
+      "dst": null,
+      "energy": false,
+      "x": 15.244,
+      "y": -3.572133125
+    },
+    {
+      "tag": "39",
+      "src": "RCONV-1",
+      "dst": "CRY-1",
+      "energy": false,
+      "x": 15.244,
+      "y": -4.655469166666666
+    },
+    {
+      "tag": "VAPOR_CRYST",
+      "src": "CRY-1",
+      "dst": "COND-CRYST",
+      "energy": false,
+      "x": 19.009966666666667,
+      "y": -4.803138333333334
+    },
+    {
+      "tag": "S4_CRYST_OUT",
+      "src": "COND-CRYST",
+      "dst": null,
+      "energy": false,
+      "x": 21.827221666666667,
+      "y": -4.353365833333333
+    },
+    {
+      "tag": "CONDENSATE_CRYST",
+      "src": "COND-CRYST",
+      "dst": "MIX-eau final",
+      "energy": false,
+      "x": 21.827221666666667,
+      "y": -5.0200375
+    },
+    {
+      "tag": "44",
+      "src": "MIX-eau final",
+      "dst": "CL-2",
+      "energy": false,
+      "x": 24.263550000000002,
+      "y": -5.2971725
+    },
+    {
+      "tag": "E4",
+      "src": "CL-2",
+      "dst": null,
+      "energy": true,
+      "x": 25.501883333333335,
+      "y": -6.003380333333333
+    },
+    {
+      "tag": "45",
+      "src": "CL-2",
+      "dst": null,
+      "energy": false,
+      "x": 25.501883333333335,
+      "y": -5.295048333333333
+    }
+  ]
+}
