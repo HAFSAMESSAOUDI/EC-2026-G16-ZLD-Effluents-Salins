@@ -1,5 +1,9 @@
-# Interface graphique
+# GUI : interface Streamlit
 
-Déposer tout le code de la GUI. Préciser l'outil retenu, les dépendances, la commande de lancement, les entrées avec unités, les plages de validité et l'interprétation des sorties.
+Depuis la racine du dépôt :
 
-Ajouter un scénario de démonstration reproductible et des captures dans `docs/_static/`. Ajouter ici et dans le README principal un lien d'application uniquement lorsqu'un déploiement fonctionnel existe.
+    python -m venv .venv
+    .venv\Scripts\activate
+    pip install -r requirements.txt
+    cd GUI
+    streamlit run app.py
