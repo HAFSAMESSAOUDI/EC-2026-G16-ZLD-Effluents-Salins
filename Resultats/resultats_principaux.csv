@@ -1,0 +1,13 @@
+indicateur,valeur,unité
+Débit d'alimentation ZLD,0.8214063932990386,kg/s
+Eau douce totale,0.7639079457681058,kg/s
+NaCl cristallisé,0.057498447530932695,kg/s
+STEC,936.0212304774124,kJ/kg
+STEC MED,456.07912861988143,kJ/kg
+STEC cristalliseur,479.942101857531,kJ/kg
+SEEC,14.695110579050205,kJ/kg
+Surface spécifique,167.26758067645355,m2/(kg/s)
+Rendement 2e principe,9.507918456976517,%
+Coût spécifique,5.096898435050319,$/m3
+Écart bilan masse,1.1102230246251565e-16,kg/s
+Écart bilan sel,1.3877787807814457e-17,kg/s
